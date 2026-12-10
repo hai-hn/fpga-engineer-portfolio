@@ -1,0 +1,20 @@
+# FPGA generated artifacts
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.jou
+*.log
+*.wdb
+*.dcp
+*.bit
+*.ltx
+xsim.dir/
+work/
+transcript
+*.wlf
+__pycache__/
+.env
