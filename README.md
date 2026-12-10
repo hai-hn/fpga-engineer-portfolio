@@ -1,0 +1,19 @@
+# FPGA Engineering Portfolio
+
+**Huynh Nhut Hai**
+
+Selected engineering case studies and educational labs covering RTL design, FPGA prototyping, SoC integration, embedded Linux, and hardware/software co-design.
+
+## Project index
+
+- [MicroBlaze Embedded Linux](projects/01-microblaze-uclinux/README.md) — Academic project exploring uClinux on a Xilinx MicroBlaze soft processor.
+- [FPGA and IP PBX](projects/02-fpga-ip-pbx/README.md) — Hardware/software integration case study; implementation details pending review.
+- [FPGA Camera System](projects/03-fpga-camera-system/README.md) — Proposed portfolio entry; scope and implementation to be confirmed.
+- [KV260 Edge AI](projects/04-kv260-edge-ai/README.md) — Embedded Linux and FPGA acceleration case study; documentation pending review.
+- [Chip Lab IDE](projects/05-chip-lab-ide/README.md) — FPGA development workflow and build automation; documentation pending review.
+- [CDC RAM UART](projects/06-cdc-ram-uart/README.md) — Practice lab: 20 MHz write domain and 10 MHz read/UART domain. Verification and CDC reports pending.
+- [RISC-V SoC](projects/07-riscv-soc/README.md) — Planned educational SoC integration lab using PicoRV32.
+
+## Publication status
+
+This portfolio is under development. Project descriptions, implementation evidence and results will be reviewed before publication. No proprietary source code is included.
